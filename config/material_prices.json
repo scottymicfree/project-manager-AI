@@ -1,0 +1,17 @@
+{
+  "materials": {
+    "lumber_treated_pine_2x4x8": 4.50,
+    "plywood_cdx_1/2": 22.00,
+    "concrete_bag_80lb": 5.25,
+    "drywall_sheet_1/2x4x8": 14.50,
+    "roofing_shingles_bundle": 35.00,
+    "copper_pipe_1/2_10ft": 24.00,
+    "wire_romex_12/2_250ft": 145.00,
+    "paint_interior_gallon": 38.00,
+    "flooring_lvt_sqft": 3.50
+  },
+  "metadata": {
+    "last_updated": "2026-05-19",
+    "region": "Midwest (Local Cache)"
+  }
+}

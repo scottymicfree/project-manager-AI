@@ -1,0 +1,15 @@
+{
+  "labor": {
+    "foreman_hourly": 65.00,
+    "carpenter_hourly": 45.00,
+    "electrician_hourly": 75.00,
+    "plumber_hourly": 80.00,
+    "apprentice_hourly": 25.00,
+    "general_labor_hourly": 20.00,
+    "xactimate_overhead_profit_percentage": 20.00
+  },
+  "metadata": {
+    "last_updated": "2026-05-19",
+    "region": "Midwest (Local Cache)"
+  }
+}

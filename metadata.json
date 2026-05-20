@@ -1,0 +1,6 @@
+{
+  "name": "LucyBuild Claims & Projects",
+  "description": "Advanced insurance claims intelligence, project management, and crew tracking platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
