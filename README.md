@@ -1,5 +1,8 @@
 # Constructor AI OS - Quality Control & Build Report
 
+> 🌐 **Fenton Lab official website:** [fentonlabai.pages.dev](https://fentonlabai.pages.dev/)  
+> Planned primary domain: `fentonlabai.com` (custom-domain connection pending).
+
 **Date of Report:** May 20, 2026
 **System:** AGI-OS App Integration Test
 **Type:** Quality Control Inspection
